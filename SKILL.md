@@ -34,7 +34,7 @@ Be ready to report a security incident to EU regulators on time — 24 hours, 72
 
 **Agensi:** https://agensi.io/skills/cra-reporting-desk-incident-readiness.
 
-**GitHub:** no public repo for this skill yet. A local staging folder exists under `github-repos-to-push/<slug>/` with a README and sample output, but it has not been published to GitHub — do not link a repo URL that returns 404.
+**GitHub:** https://github.com/VIKRAM-1318/cra-reporting-desk-incident-readiness
 
 ## Who this is for
 

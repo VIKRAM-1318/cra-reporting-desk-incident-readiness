@@ -1,0 +1,30 @@
+{
+  "organisation_profile": {
+    "legal_name": "Example Gateway Inc.",
+    "role": "manufacturer"
+  },
+  "product_inventory": [
+    {
+      "product_id": "EGW-400",
+      "version": "2.4.1",
+      "cra_classification": "default"
+    }
+  ],
+  "eu_market_map": ["DE", "FR", "IE"],
+  "incident_record": {
+    "incident_id": "VULN-EXAMPLE-07",
+    "incident_type": "actively_exploited_vulnerability",
+    "detection_timestamp": "2026-11-19T07:30:00+00:00",
+    "awareness_timestamp": "2026-11-19T09:00:00+00:00",
+    "corrective_measure_available_at": null
+  },
+  "evidence_bundle": [
+    {"item": "Incident log entry", "status": "ready", "owner": "Security Ops"},
+    {"item": "Affected-product list", "status": "ready", "owner": "Product Eng"},
+    {"item": "Initial severity assessment", "status": "ready", "owner": "PSIRT"},
+    {"item": "Internal escalation record", "status": "ready", "owner": "Incident Commander"},
+    {"item": "Exploitability assessment", "status": "missing", "owner": "PSIRT", "due_target": "2026-11-20T03:00:00+00:00"},
+    {"item": "Customer-notification draft", "status": "missing", "owner": "Comms", "due_target": "2026-11-20T06:00:00+00:00"},
+    {"item": "Regulator submission draft", "status": "missing", "owner": "Legal", "due_target": "2026-11-20T07:00:00+00:00"}
+  ]
+}
